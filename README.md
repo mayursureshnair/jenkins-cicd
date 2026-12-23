@@ -2,8 +2,7 @@
 
 An end-to-end automated CI/CD pipeline built with **Jenkins**, **Docker**, **Docker Hub**, **Docker Compose**, and **GitHub Webhooks** across a distributed two-node **AWS EC2** setup, with infrastructure monitoring and alerting powered by **Amazon CloudWatch** and **Amazon SNS**. Every push to the `main` branch automatically triggers Jenkins to build, push, and redeploy a containerized Python Flask calculator application in **~16–27 seconds** (reduced from 15+ minutes).
 
-<img width="3600" height="2240" alt="1000294982" src="https://github.com/user-attachments/assets/40dbae3e-c984-4664-8dba-cc75960a4344" />
-
+<img width="3520" height="1970" alt="jenkins-cicd-pipeline-diagram" src="https://github.com/user-attachments/assets/59cee252-2fbb-457d-8aec-a3773765a935" />
 
 ---
 
